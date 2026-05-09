@@ -1,4 +1,4 @@
-# Hi, I'm Caio 👋
+# Hi, I'm Caio Ribeiro 👋
 
 Frontend Developer focused on modern web technologies.
 
