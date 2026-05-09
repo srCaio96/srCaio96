@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Caio 👋
 
-<!--
-**srCaio96/srCaio96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on modern web technologies.
 
-Here are some ideas to get you started:
+## Technologies
+- JavaScript
+- React
+- Tailwind CSS
+- Node.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+⭐ Mario Quest  
+⭐ App Cadastro Usuário  
+⭐ React Projects  
+
+## Portfolio
+
+https://srcaio.com
