@@ -57,7 +57,7 @@ A web application developed to practice **React, API integration and application
 
 **React · JavaScript · Node.js · Vite · REST API**
 
-🔗 [Repository](https://github.com/srCaio96/dogmedia) • [Live Demo](https://srcaio.com/featured-projecs/dogmedia)
+🔗 [Repository](https://github.com/srCaio96/dogmedia) • [Live Demo](https://srcaio.com/featured-projects/dogmedia)
 
 ---
 
